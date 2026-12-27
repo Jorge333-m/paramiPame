@@ -1,1 +1,3 @@
-# para-mi-reina
+# Un juego para ti
+
+Algo clásico :3
